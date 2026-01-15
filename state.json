@@ -1,0 +1,107 @@
+{
+  "cookies": [
+    {
+      "name": "_ga",
+      "value": "GA1.1.1651089188.1767146409",
+      "domain": ".rahulshettyacademy.com",
+      "path": "/",
+      "expires": 1801706408.731254,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1767146408903.441079294615476586",
+      "domain": ".rahulshettyacademy.com",
+      "path": "/",
+      "expires": 1774922410,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "test_cookie",
+      "value": "CheckForPermission",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1767147309.029219,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bcookie",
+      "value": "\"v=2&d049c63a-11d5-4cc1-805a-3dcd2cec8745\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1798682409.10564,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "li_gc",
+      "value": "MTswOzE3NjcxNDY0MDc7MjswMjEEm7fL+ulojMBYsex9gzAfBAn4vhy3hK0WqR5yrk2uKA==",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1782698409.105757,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lidc",
+      "value": "\"b=TGST04:s=T:r=T:a=T:p=T:g=3596:u=1:x=1:i=1767146407:t=1767232807:v=2:sig=AQE9dvYVOFDN8Rpa-fFMSBb_oo5XoS47\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1767232809.105804,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.725319206.1767146409.72858921.1767146410.1767146410",
+      "domain": ".rahulshettyacademy.com",
+      "path": "/",
+      "expires": 1774922409,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_NVJT9K1HZ2",
+      "value": "GS2.1.s1767146408$o1$g0$t1767146410$j58$l0$h1751227568",
+      "domain": ".rahulshettyacademy.com",
+      "path": "/",
+      "expires": 1801706410.324002,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://rahulshettyacademy.com",
+      "localStorage": [
+        {
+          "name": "lastExternalReferrer",
+          "value": "empty"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":1,\"timeouts\":0,\"creationTimeMs\":1767146408656},\"expires\":1774922408656}}"
+        },
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1767146408895"
+        },
+        {
+          "name": "topicsLastReferenceTime",
+          "value": "1767146410417"
+        }
+      ]
+    }
+  ]
+}
